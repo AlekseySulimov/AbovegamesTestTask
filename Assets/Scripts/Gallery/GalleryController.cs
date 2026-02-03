@@ -10,7 +10,7 @@ public class GalleryController : MonoBehaviour
     public ImageLoader loader;
 
     const int totalImages = 66;
-    const int bufferRows = 0;
+    const int bufferRows = 3;
 
     List<int> filtered = new();
     List<ImageCell> pool = new();
@@ -21,7 +21,7 @@ public class GalleryController : MonoBehaviour
 
     void Start()
     {
-        columns = grid.constraintCount;
+        columns = 3;
         cellHeight = grid.cellSize.y + grid.spacing.y;
 
         SetFilter(GalleryFilter.All);
