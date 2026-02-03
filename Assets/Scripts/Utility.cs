@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class PosBrain : MonoBehaviour
+public class Utility : MonoBehaviour
 {
     public Vector2 posBanner;
 
